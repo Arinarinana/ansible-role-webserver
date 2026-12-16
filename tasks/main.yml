@@ -41,3 +41,13 @@
     name: "{{ webserver_service }}"
     state: started
     enabled: true
+
+- name: Install additional packages
+  ansible.builtin.package:
+    name: "{{ webserver_extra_packages }}"
+    state: present
+  when: webserver_extra_packages | length > 0
+
+- name: Validate nginx configuration
+  ansible.builtin.command: nginx -t
+  changed_when: false

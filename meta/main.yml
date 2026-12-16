@@ -1,5 +1,6 @@
 ---
 galaxy_info:
+  namespace: arinarinana
   role_name: webserver
   author: Arina
   description: Nginx web server for Ubuntu and Rocky Linux

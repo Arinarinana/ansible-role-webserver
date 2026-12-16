@@ -1,0 +1,11 @@
+---
+argument_specs:
+  main:
+    short_description: Nginx web server
+    options:
+      webserver_port:
+        type: int
+        default: 80
+      webserver_site_title:
+        type: str
+        default: Hello from Ansible

@@ -2,4 +2,7 @@ server {
     listen {{ webserver_port }} default_server;
     server_name {{ webserver_server_name }};
     root {{ webserver_root }};
+{% if webserver_gzip %}
+    gzip on;
+{% endif %}
 }

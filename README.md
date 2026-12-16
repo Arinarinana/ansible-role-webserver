@@ -20,6 +20,7 @@
 | webserver_root | /var/www/webserver |
 | webserver_server_name | inventory_hostname |
 | webserver_site_title | Hello from Ansible |
+| webserver_gzip | true |
 
 ## Пример использования
 
